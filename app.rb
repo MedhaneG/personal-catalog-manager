@@ -110,3 +110,4 @@ class App
     @storage.save("labels", @labels.map { |l| { title: l.title, color: l.color } })
   end
 end
+
