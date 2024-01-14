@@ -18,3 +18,4 @@ class Game < Item
     "[Game] #{@title} (#{@publish_date.year})#{@multiplayer ? " [MP]" : ""}"
   end
 end
+
