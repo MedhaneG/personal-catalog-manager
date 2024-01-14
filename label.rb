@@ -18,3 +18,4 @@ class Label
     "#{@title} [#{@color}] (#{@items.length} items)"
   end
 end
+
