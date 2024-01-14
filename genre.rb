@@ -17,3 +17,4 @@ class Genre
     "#{@name} (#{@items.length} items)"
   end
 end
+
