@@ -117,3 +117,5 @@ end
 # Search
 
 # Author linking
+
+# Total count
