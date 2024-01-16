@@ -19,3 +19,5 @@ class Label
   end
 end
 
+
+# Special chars
